@@ -1,0 +1,4 @@
+id,name,expected_voters
+node-01,North District,3
+node-02,South District,3
+node-03,East District,3

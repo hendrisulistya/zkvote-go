@@ -1,0 +1,111 @@
+{
+  "election_id": "election-1766314422",
+  "version": "1.0",
+  "title": "Test Election 2024",
+  "description": "Testing simplified timeline",
+  "candidates": [
+    {
+      "id": 0,
+      "name": "Alice"
+    },
+    {
+      "id": 1,
+      "name": "Bob"
+    },
+    {
+      "id": 2,
+      "name": "Charlie"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node-01",
+      "name": "North District",
+      "expected_voters": 3
+    },
+    {
+      "id": "node-02",
+      "name": "South District",
+      "expected_voters": 3
+    },
+    {
+      "id": "node-03",
+      "name": "East District",
+      "expected_voters": 3
+    }
+  ],
+  "timeline": {
+    "preparation_hours": 0,
+    "voting_hours": 24,
+    "aggregation_hours": 1,
+    "genesis_time": "2025-12-21T10:53:42.036936Z",
+    "voting_start": "2025-12-21T11:00:00Z",
+    "voting_end": "2025-12-22T11:00:00Z",
+    "aggregation_end": "2025-12-22T12:00:00Z"
+  },
+  "crypto": {
+    "curve": "P-256",
+    "authority_public_key": {
+      "X": 65414176372789444450378882369962326134544417383092451806078518497963248937095,
+      "Y": 101506516291104430729767120461004394290320313414504394123233702674313206679949
+    },
+    "generator_h": {
+      "X": 87472089803588841500521602199235292826572913999656618391271828385963253070858,
+      "Y": 3256561356443863072445023040689743220512474012020851097667492530140003450340
+    },
+    "threshold_scheme": {
+      "total_trustees": 5,
+      "required_threshold": 3,
+      "trustees": [
+        {
+          "id": "trustee-1",
+          "name": "Internal Representative 1",
+          "role": "internal",
+          "public_key": {
+            "X": null,
+            "Y": null
+          }
+        },
+        {
+          "id": "trustee-2",
+          "name": "Internal Representative 2",
+          "role": "internal",
+          "public_key": {
+            "X": null,
+            "Y": null
+          }
+        },
+        {
+          "id": "trustee-3",
+          "name": "Independent Observer 1",
+          "role": "independent",
+          "public_key": {
+            "X": null,
+            "Y": null
+          }
+        },
+        {
+          "id": "trustee-4",
+          "name": "Independent Observer 2",
+          "role": "independent",
+          "public_key": {
+            "X": null,
+            "Y": null
+          }
+        },
+        {
+          "id": "trustee-5",
+          "name": "Independent Observer 3",
+          "role": "independent",
+          "public_key": {
+            "X": null,
+            "Y": null
+          }
+        }
+      ]
+    }
+  },
+  "created_at": "2025-12-21T10:53:42.036936Z",
+  "genesis_hash": "ce8eae48a8b7a335e81292a616adb4f82ed4aca041ccb6419bb4b9eae4a3a641",
+  "signatures": []
+}
